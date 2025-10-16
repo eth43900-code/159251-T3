@@ -1,0 +1,104 @@
+<METRICS profile="Class count metrics" timestamp="周四, 9 10月 2025 16:57:11 CST">
+	<METRIC category="Package" name="Number of classes" abbreviation="C">
+		<VALUE measured="org.apache.commons.text" value="92.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="14.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="2.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="62.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="14.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="12.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="52.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="31.0"/>
+	</METRIC>
+	<METRIC category="Package" name="Number of classes (recursive)" abbreviation="C(rec)">
+		<VALUE measured="" value="285.0"/>
+		<VALUE measured="org" value="285.0"/>
+		<VALUE measured="org.apache" value="285.0"/>
+		<VALUE measured="org.apache.commons" value="285.0"/>
+		<VALUE measured="org.apache.commons.text" value="285.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="14.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="2.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="63.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="14.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="12.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="52.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="31.0"/>
+	</METRIC>
+	<METRIC category="Package" name="Number of product classes" abbreviation="Cp">
+		<VALUE measured="org.apache.commons.text" value="39.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="10.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="0.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="30.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="0.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="9.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="9.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="28.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="17.0"/>
+	</METRIC>
+	<METRIC category="Package" name="Number of product classes (recursive)" abbreviation="Cp(rec)">
+		<VALUE measured="" value="143.0"/>
+		<VALUE measured="org" value="143.0"/>
+		<VALUE measured="org.apache" value="143.0"/>
+		<VALUE measured="org.apache.commons" value="143.0"/>
+		<VALUE measured="org.apache.commons.text" value="143.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="10.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="0.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="30.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="0.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="9.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="9.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="28.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="17.0"/>
+	</METRIC>
+	<METRIC category="Package" name="Number of test classes" abbreviation="Ct">
+		<VALUE measured="org.apache.commons.text" value="53.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="4.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="32.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="3.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="24.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="14.0"/>
+	</METRIC>
+	<METRIC category="Package" name="Number of test classes (recursive)" abbreviation="TC(rec)">
+		<VALUE measured="" value="142.0"/>
+		<VALUE measured="org" value="142.0"/>
+		<VALUE measured="org.apache" value="142.0"/>
+		<VALUE measured="org.apache.commons" value="142.0"/>
+		<VALUE measured="org.apache.commons.text" value="142.0"/>
+		<VALUE measured="org.apache.commons.text.diff" value="4.0"/>
+		<VALUE measured="org.apache.commons.text.io" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.jmh" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.lookup" value="33.0"/>
+		<VALUE measured="org.apache.commons.text.lookup.external" value="1.0"/>
+		<VALUE measured="org.apache.commons.text.matcher" value="5.0"/>
+		<VALUE measured="org.apache.commons.text.numbers" value="3.0"/>
+		<VALUE measured="org.apache.commons.text.similarity" value="24.0"/>
+		<VALUE measured="org.apache.commons.text.translate" value="14.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of classes" abbreviation="C">
+		<VALUE measured="commons-text" value="285.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of product classes" abbreviation="Cp">
+		<VALUE measured="commons-text" value="143.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of test classes" abbreviation="Ct">
+		<VALUE measured="commons-text" value="142.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of classes" abbreviation="C">
+		<VALUE measured="project" value="285.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of product classes" abbreviation="Cp">
+		<VALUE measured="project" value="143.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of test classes" abbreviation="Ct">
+		<VALUE measured="project" value="142.0"/>
+	</METRIC>
+</METRICS>

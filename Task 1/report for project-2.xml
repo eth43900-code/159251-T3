@@ -1,0 +1,71 @@
+<METRICS profile="Number of files metrics" timestamp="周四, 9 10月 2025 17:16:41 CST">
+	<METRIC category="Module" name="Number of CSS files" abbreviation="CSS">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of files" abbreviation="FILES">
+		<VALUE measured="commons-text" value="254.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of Groovy files" abbreviation="Groovy">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of HTML files" abbreviation="HTML">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of Java files" abbreviation="J">
+		<VALUE measured="commons-text" value="210.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of JavaScript files" abbreviation="JS">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of JSP files" abbreviation="JSP">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of Kotlin files" abbreviation="KT">
+		<VALUE measured="commons-text" value="0.0"/>
+	</METRIC>
+	<METRIC category="Module" name="Number of XML files" abbreviation="XML">
+		<VALUE measured="commons-text" value="18.0"/>
+	</METRIC>
+	<METRIC category="FileType" name="Number of files" abbreviation="FILES">
+		<VALUE measured=".gitignore (GitIgnore)" value="1.0"/>
+		<VALUE measured="CSV/TSV 数据" value="1.0"/>
+		<VALUE measured="Java" value="210.0"/>
+		<VALUE measured="Markdown" value="6.0"/>
+		<VALUE measured="Shell 脚本" value="1.0"/>
+		<VALUE measured="Velocity 模板" value="1.0"/>
+		<VALUE measured="XML" value="18.0"/>
+		<VALUE measured="YAML" value="6.0"/>
+		<VALUE measured="属性" value="2.0"/>
+		<VALUE measured="文本" value="8.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of CSS files" abbreviation="CSS">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of files" abbreviation="FILES">
+		<VALUE measured="project" value="254.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of Groovy files" abbreviation="Groovy">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of HTML files" abbreviation="HTML">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of Java files" abbreviation="J">
+		<VALUE measured="project" value="210.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of JavaScript files" abbreviation="JS">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of JSP files" abbreviation="JSP">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of Kotlin files" abbreviation="KT">
+		<VALUE measured="project" value="0.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of modules" abbreviation="MOD">
+		<VALUE measured="project" value="1.0"/>
+	</METRIC>
+	<METRIC category="Project" name="Number of XML files" abbreviation="XML">
+		<VALUE measured="project" value="18.0"/>
+	</METRIC>
+</METRICS>

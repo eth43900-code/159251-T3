@@ -1,0 +1,61 @@
+a. number of files:
+Number of files metrics	周四	 9 10月 2025 17:16:41 CST								
+Module	CSS	FILES	Groovy	HTML	J	JS	JSP	KT	XML	
+commons-text	0	254	0	0	210	0	0	0	18	
+										
+FileType	FILES									
+.gitignore (GitIgnore)	1									
+CSV/TSV 数据	1									
+Java	210									
+Markdown	6									
+Shell 脚本	1									
+Velocity 模板	1									
+XML	18									
+YAML	6									
+属性	2									
+文本	8									
+										
+Project	CSS	FILES	Groovy	HTML	J	JS	JSP	KT	MOD	XML
+project	0	254	            0             0	      210	0	0	0	   1	          18
+
+b. number of classes:
+Class count metrics	周四	 9 10月 2025 16:57:11 CST				
+Package	C	C(rec)	Cp	Cp(rec)	Ct	TC(rec)
+	n/a	285	n/a	143	n/a	142
+org	n/a	285	n/a	143	n/a	142
+org.apache	n/a	285	n/a	143	n/a	142
+org.apache.commons	n/a	285	n/a	143	n/a	142
+org.apache.commons.text	92	285	39	143	53	142
+org.apache.commons.text.diff	14	14	10	10	4	4
+org.apache.commons.text.io	2	2	1	1	1	1
+org.apache.commons.text.jmh	5	5	0	0	5	5
+org.apache.commons.text.lookup	62	63	30	30	32	33
+org.apache.commons.text.lookup.external	1	1	0	0	1	1
+org.apache.commons.text.matcher	14	14	9	9	5	5
+org.apache.commons.text.numbers	12	12	9	9	3	3
+org.apache.commons.text.similarity	52	52	28	28	24	24
+org.apache.commons.text.translate	31	31	17	17	14	14
+						
+Module	C	Cp	Ct			
+commons-text	285	143	142			
+						
+Project	C	Cp	Ct			
+project	285	143	142			
+
+c. name of the largest class file (.java) in the project based on the LOC value:
+Export:
+	Lines of code metrics	周四	 9 10月 2025 16:57:38 CST			
+	Method	CLOC	JLOC	LOC	NCLOC	RLOC
+The largest class file is "org.apache.commons.text.TextStringBuilder" and its value of LOC is 2823.
+
+d. The name of the two classes (or packages) with the highest coupling values (Using one of the following metrics: Afferent/Efferent coupling or Coupling Between Objects (CBC)):
+Export:
+Chidamber-Kemerer metrics	周四	 9 10月 2025 17:45:20 CST				
+Class	CBO	DIT	LCOM	NOC	RFC	WMC
+They are"org.apache.commons.text.lookup.StringLookupFactory"(value is 38) and "org.apache.commons.text.lookup.AbstractStringLookup"(value is 22).
+
+e. The name of the class with the highest Cyclomatic Complexity (or weighted complexity) value.
+Export:
+Complexity metrics	周四	 9 10月 2025 16:58:13 CST		
+Method	CogC	ev(G)	iv(G)	v(G)
+Its name is "org.apache.commons.text.TextStringBuilder" and its complexity (WMC)is 383.
